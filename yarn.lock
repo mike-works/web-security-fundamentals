@@ -3803,6 +3803,11 @@ helmet-csp@2.10.0:
     content-security-policy-builder "2.1.0"
     dasherize "2.0.0"
 
+helmet-csp@5.0.0:
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/helmet-csp/-/helmet-csp-5.0.0.tgz#6d3147fab02c4eddb569b70c3714fbaa937b7c46"
+  integrity sha512-FygN2UsEnPRBrawl1xG3O4nU+oLiOto4uJIjE3WR80xgbrQ4PeYVQwaNxxhVF2+2DCz5NmiywdGN6Os419hVUQ==
+
 helmet@3.23.3:
   version "3.23.3"
   resolved "https://registry.yarnpkg.com/helmet/-/helmet-3.23.3.tgz#5ba30209c5f73ded4ab65746a3a11bedd4579ab7"
